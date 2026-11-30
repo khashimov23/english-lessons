@@ -1,0 +1,42 @@
+{
+  "lesson": 25,
+  "title": "Yoqtirish",
+  "hook": [
+    "Nimani yoqtirasiz?",
+    "Inglizcha ayting."
+  ],
+  "hook_voice": "Lesson twenty-five. I like tea. I don't like coffee.",
+  "hook_big": [
+    "Nimani yoqtirasiz?",
+    "Inglizcha ayting."
+  ],
+  "hook_say": "Nimani yoqtirishingizni inglizcha aytishni o'rganamiz!",
+  "items": [
+    {
+      "en": "I like tea",
+      "tr": "ay layk ti",
+      "uz": "Men choyni yoqtiraman",
+      "when": "Yoqqan narsa haqida"
+    },
+    {
+      "en": "I don't like coffee",
+      "tr": "ay dount layk kofi",
+      "uz": "Men qahvani yoqtirmayman",
+      "when": "Yoqmagan narsa haqida"
+    },
+    {
+      "en": "Do you like music?",
+      "tr": "du yu layk myuzik",
+      "uz": "Siz musiqani yoqtirasizmi?",
+      "when": "Didini so'raganda"
+    }
+  ],
+  "example": {
+    "en": "I like tea. I don't like coffee.",
+    "uz": "Men choyni yoqtiraman. Men qahvani yoqtirmayman."
+  },
+  "cta": "I like tea",
+  "next": "26-dars: Menda bor",
+  "end_say": "Saqlab qo'ying! Ertaga yigirma oltinchi dars: menda bor.",
+  "caption": "0 dan ingliz tili, 25-dars: inglizcha «yoqtiraman».\n\nI like tea — Men choyni yoqtiraman\nI don't like coffee — Men qahvani yoqtirmayman\nDo you like music? — Siz musiqani yoqtirasizmi?\n\nSiz nimani yoqtirasiz? Izohda inglizcha yozing: I like ...\nSaqlab qo'ying va ingliz tilini boshlamoqchi bo'lgan do'stingizga yuboring.\nErtaga 26-dars: Menda bor.\n\n#ingliztili #inglizchaoson #0daningliztili #english #uzbekistan"
+}
