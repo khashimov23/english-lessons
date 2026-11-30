@@ -1,0 +1,42 @@
+{
+ "lesson": 23,
+ "title": "Inkor: qilmayman",
+ "hook": [
+  "«Yo'q, qilmayman»",
+  "inglizcha qanday?"
+ ],
+ "hook_voice": "Lesson twenty-three. I don't. He doesn't.",
+ "hook_big": [
+  "«Yo'q, qilmayman»",
+  "inglizcha qanday?"
+ ],
+ "hook_say": "Qilmayman degan gapni inglizcha qanday aytamiz?",
+ "items": [
+  {
+   "en": "I don't know",
+   "tr": "ay dount nou",
+   "uz": "Men bilmayman",
+   "when": "Bilmaganingizda"
+  },
+  {
+   "en": "I don't eat meat",
+   "tr": "ay dount it mit",
+   "uz": "Men go'sht yemayman",
+   "when": "O'zingiz haqingizda"
+  },
+  {
+   "en": "He doesn't work",
+   "tr": "hi daznt vork",
+   "uz": "U ishlamaydi",
+   "when": "Boshqa kishi haqida"
+  }
+ ],
+ "example": {
+  "en": "I don't eat meat. He doesn't drink tea.",
+  "uz": "Men go'sht yemayman. U choy ichmaydi."
+ },
+ "cta": "I don't know",
+ "next": "24-dars: Savol: qilasizmi?",
+ "end_say": "Saqlab qo'ying! Ertaga yigirma to'rtinchi darsda ko'rishamiz.",
+ "caption": "0 dan ingliz tili, 23-dars: inglizcha inkor gap.\n\nI don't know — Men bilmayman\nI don't eat meat — Men go'sht yemayman\nHe doesn't work — U ishlamaydi\n\nInkor qilish uchun fe'l oldiga don't qo'yiladi: I don't, you don't. He yoki she bilan doesn't bo'ladi va fe'ldagi -s tushib qoladi: he works — he doesn't work.\nSaqlab qo'ying va ingliz tilini boshlamoqchi bo'lgan do'stingizga yuboring.\nErtaga 24-dars: Savol: qilasizmi?\n\n#ingliztili #inglizchaoson #0daningliztili #english #uzbekistan"
+}
