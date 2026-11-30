@@ -1,0 +1,42 @@
+{
+ "lesson": 24,
+ "title": "Savol: qilasizmi?",
+ "hook": [
+  "Inglizcha savol",
+  "qanday beriladi?"
+ ],
+ "hook_voice": "Lesson twenty-four. Do you? Does he?",
+ "hook_big": [
+  "Inglizcha savol",
+  "qanday beriladi?"
+ ],
+ "hook_say": "Inglizcha savol qanday beriladi? Hozir o'rganamiz!",
+ "items": [
+  {
+   "en": "Do you work?",
+   "tr": "du yu vork",
+   "uz": "Siz ishlaysizmi?",
+   "when": "Ish haqida so'raganda"
+  },
+  {
+   "en": "Do you speak English?",
+   "tr": "du yu spik inglish",
+   "uz": "Siz inglizcha gapirasizmi?",
+   "when": "Til haqida so'raganda"
+  },
+  {
+   "en": "Does he live here?",
+   "tr": "daz hi liv hir",
+   "uz": "U shu yerda yashaydimi?",
+   "when": "Boshqa kishi haqida"
+  }
+ ],
+ "example": {
+  "en": "Do you speak English? Yes, I do.",
+  "uz": "Siz inglizcha gapirasizmi? Ha, gapiraman."
+ },
+ "cta": "Do you work?",
+ "next": "25-dars: Yoqtirish",
+ "end_say": "Saqlab qo'ying! Ertaga yigirma beshinchi dars: yoqtirish.",
+ "caption": "0 dan ingliz tili, 24-dars: inglizcha savol berish.\n\nDo you work? — Siz ishlaysizmi?\nDo you speak English? — Siz inglizcha gapirasizmi?\nDoes he live here? — U shu yerda yashaydimi?\n\nSavol berish uchun gap boshiga Do qo'yiladi, he yoki she bilan esa Does. Qisqa javob: Yes, I do — Ha. No, I don't — Yo'q.\nSaqlab qo'ying va ingliz tilini boshlamoqchi bo'lgan do'stingizga yuboring.\nErtaga 25-dars: Yoqtirish.\n\n#ingliztili #inglizchaoson #0daningliztili #english #uzbekistan"
+}
