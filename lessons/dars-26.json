@@ -1,0 +1,42 @@
+{
+  "lesson": 26,
+  "title": "Menda bor",
+  "hook": [
+    "«Menda bor» degan gap",
+    "inglizchada juda oson."
+  ],
+  "hook_voice": "Lesson twenty-six. I have a car. He has a sister.",
+  "hook_big": [
+    "«Menda bor» degan gap",
+    "inglizchada juda oson."
+  ],
+  "hook_say": "Menda bor degan gapni inglizcha aytish juda oson!",
+  "items": [
+    {
+      "en": "I have a car",
+      "tr": "ay hev e kar",
+      "uz": "Menda mashina bor",
+      "when": "Narsangiz haqida"
+    },
+    {
+      "en": "He has a sister",
+      "tr": "hi hez e sister",
+      "uz": "Uning singlisi bor",
+      "when": "Boshqa kishi haqida"
+    },
+    {
+      "en": "Do you have a pen?",
+      "tr": "du yu hev e pen",
+      "uz": "Sizda ruchka bormi?",
+      "when": "Biror narsa so'raganda"
+    }
+  ],
+  "example": {
+    "en": "I have a car. He has a sister.",
+    "uz": "Menda mashina bor. Uning singlisi bor."
+  },
+  "cta": "I have a car",
+  "next": "27-dars: Qila olaman",
+  "end_say": "Saqlab qo'ying! Ertaga yigirma yettinchi dars: qila olaman.",
+  "caption": "0 dan ingliz tili, 26-dars: inglizcha «menda bor».\n\nI have a car — Menda mashina bor\nHe has a sister — Uning singlisi bor\nDo you have a pen? — Sizda ruchka bormi?\n\nI, you, we, they bilan have, he yoki she bilan esa has aytiladi: I have — he has. Savolda yana have qaytadi: Does he have a car?\nSaqlab qo'ying va ingliz tilini boshlamoqchi bo'lgan do'stingizga yuboring.\nErtaga 27-dars: Qila olaman.\n\n#ingliztili #inglizchaoson #0daningliztili #english #uzbekistan"
+}
