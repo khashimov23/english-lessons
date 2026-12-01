@@ -1,0 +1,42 @@
+{
+ "lesson": 28,
+ "title": "Hafta kunlari",
+ "hook": [
+  "Hafta kunlarini",
+  "inglizcha bilasizmi?"
+ ],
+ "hook_voice": "Lesson twenty-eight. Days of the week.",
+ "hook_big": [
+  "Hafta kunlarini",
+  "inglizcha bilasizmi?"
+ ],
+ "hook_say": "Hafta kunlarini inglizcha bilasizmi? Birga o'rganamiz!",
+ "items": [
+  {
+   "en": "Monday, Tuesday",
+   "tr": "mandey, tyuzdey",
+   "uz": "Dushanba, seshanba",
+   "when": "Hafta boshida"
+  },
+  {
+   "en": "Wednesday, Thursday",
+   "tr": "venzdey, sorzdey",
+   "uz": "Chorshanba, payshanba",
+   "when": "Hafta o'rtasida"
+  },
+  {
+   "en": "Friday, Saturday",
+   "tr": "fraydey, seterdey",
+   "uz": "Juma, shanba",
+   "when": "Hafta oxirida"
+  }
+ ],
+ "example": {
+  "en": "Today is Sunday.",
+  "uz": "Bugun yakshanba."
+ },
+ "cta": "Monday, Tuesday",
+ "next": "29-dars: Soat nechchi?",
+ "end_say": "Saqlab qo'ying! Ertaga yigirma to'qqizinchi dars: soat nechchi?",
+ "caption": "0 dan ingliz tili, 28-dars: inglizcha hafta kunlari.\n\nMonday, Tuesday — Dushanba, seshanba\nWednesday, Thursday — Chorshanba, payshanba\nFriday, Saturday — Juma, shanba\n\nYettinchi kun: Sunday — yakshanba. Hafta kunlari inglizchada doim katta harf bilan yoziladi. Bugun qaysi kun? Izohda inglizcha yozing: Today is ...\nSaqlab qo'ying va ingliz tilini boshlamoqchi bo'lgan do'stingizga yuboring.\nErtaga 29-dars: Soat nechchi?\n\n#ingliztili #inglizchaoson #0daningliztili #english #uzbekistan"
+}
