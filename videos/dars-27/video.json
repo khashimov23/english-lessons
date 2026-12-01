@@ -1,0 +1,42 @@
+{
+ "lesson": 27,
+ "title": "Qila olaman",
+ "hook": [
+  "Suzishni bilasizmi?",
+  "Inglizcha javob bering."
+ ],
+ "hook_voice": "Lesson twenty-seven. I can swim. I can't drive.",
+ "hook_big": [
+  "Suzishni bilasizmi?",
+  "Inglizcha javob bering."
+ ],
+ "hook_say": "Suzishni bilasizmi? Inglizcha javob berishni o'rganamiz!",
+ "items": [
+  {
+   "en": "I can swim",
+   "tr": "ay ken svim",
+   "uz": "Men suza olaman",
+   "when": "Qo'lingizdan kelsa"
+  },
+  {
+   "en": "I can't drive",
+   "tr": "ay kent drayv",
+   "uz": "Men mashina hayday olmayman",
+   "when": "Qo'lingizdan kelmasa"
+  },
+  {
+   "en": "Can you help me?",
+   "tr": "ken yu help mi",
+   "uz": "Menga yordam bera olasizmi?",
+   "when": "Yordam so'raganda"
+  }
+ ],
+ "example": {
+  "en": "I can swim. I can't drive.",
+  "uz": "Men suza olaman. Men mashina hayday olmayman."
+ },
+ "cta": "I can swim",
+ "next": "28-dars: Hafta kunlari",
+ "end_say": "Saqlab qo'ying! Ertaga yigirma sakkizinchi dars: hafta kunlari.",
+ "caption": "0 dan ingliz tili, 27-dars: inglizcha «qila olaman».\n\nI can swim — Men suza olaman\nI can't drive — Men mashina hayday olmayman\nCan you help me? — Menga yordam bera olasizmi?\n\ncan dan keyin fe'l o'zgarmaydi, he yoki she bilan ham -s qo'shilmaydi: he can swim. Inkorda can't bo'ladi.\nSaqlab qo'ying va ingliz tilini boshlamoqchi bo'lgan do'stingizga yuboring.\nErtaga 28-dars: Hafta kunlari.\n\n#ingliztili #inglizchaoson #0daningliztili #english #uzbekistan"
+}
