@@ -1,0 +1,42 @@
+{
+ "lesson": 29,
+ "title": "Soat nechchi?",
+ "hook": [
+  "Vaqtni inglizcha",
+  "so'ray olasizmi?"
+ ],
+ "hook_voice": "Lesson twenty-nine. What time is it? It's five o'clock.",
+ "hook_big": [
+  "Vaqtni inglizcha",
+  "so'ray olasizmi?"
+ ],
+ "hook_say": "Vaqtni inglizcha so'ray olasizmi? Hozir o'rganamiz!",
+ "items": [
+  {
+   "en": "What time is it?",
+   "tr": "vot taym iz it",
+   "uz": "Soat nechchi?",
+   "when": "Vaqtni so'raganda"
+  },
+  {
+   "en": "It's five o'clock",
+   "tr": "its fayv oklok",
+   "uz": "Soat besh",
+   "when": "Soat aniq bo'lsa"
+  },
+  {
+   "en": "It's half past five",
+   "tr": "its hef pest fayv",
+   "uz": "Soat besh yarim",
+   "when": "Yarim soat o'tsa"
+  }
+ ],
+ "example": {
+  "en": "What time is it? It's five o'clock.",
+  "uz": "Soat nechchi? Soat besh."
+ },
+ "cta": "What time is it?",
+ "next": "30-dars: Odob so'zlari va takrorlash",
+ "end_say": "Saqlab qo'ying! Ertaga o'ttizinchi dars: odob so'zlari va takrorlash.",
+ "caption": "0 dan ingliz tili, 29-dars: inglizcha soat so'rash.\n\nWhat time is it? — Soat nechchi?\nIt's five o'clock — Soat besh\nIt's half past five — Soat besh yarim\n\no'clock faqat aniq soatda aytiladi: It's two o'clock — soat ikki. Yarim soat uchun half past: half past two — ikki yarim. Hozir soat nechchi? Izohda inglizcha yozing: It's ...\nSaqlab qo'ying va ingliz tilini boshlamoqchi bo'lgan do'stingizga yuboring.\nErtaga 30-dars: Odob so'zlari va takrorlash.\n\n#ingliztili #inglizchaoson #0daningliztili #english #uzbekistan"
+}
