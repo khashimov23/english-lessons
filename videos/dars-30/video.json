@@ -1,0 +1,42 @@
+{
+ "lesson": 30,
+ "title": "Odob so'zlari va takrorlash",
+ "hook": [
+  "Har kuni kerak",
+  "3 ta odob so'zi."
+ ],
+ "hook_voice": "Lesson thirty. Please, thank you, sorry.",
+ "hook_big": [
+  "Har kuni kerak",
+  "3 ta odob so'zi."
+ ],
+ "hook_say": "Har kuni kerak bo'ladigan uchta odob so'zini o'rganamiz!",
+ "items": [
+  {
+   "en": "Please",
+   "tr": "pliz",
+   "uz": "Iltimos",
+   "when": "Iltimos qilganda"
+  },
+  {
+   "en": "Thank you",
+   "tr": "senk yu",
+   "uz": "Rahmat",
+   "when": "Rahmat aytganda"
+  },
+  {
+   "en": "Sorry",
+   "tr": "sori",
+   "uz": "Kechirasiz",
+   "when": "Uzr so'raganda"
+  }
+ ],
+ "example": {
+  "en": "Please help me. Thank you!",
+  "uz": "Iltimos, menga yordam bering. Rahmat!"
+ },
+ "cta": "Please",
+ "next": "1-darsdan boshlab takrorlang",
+ "end_say": "Saqlab qo'ying! Ertaga birinchi darsdan boshlab takrorlang.",
+ "caption": "0 dan ingliz tili, 30-dars: inglizcha odob so'zlari.\n\nPlease — Iltimos\nThank you — Rahmat\nSorry — Kechirasiz\n\nNotanish odamga murojaat qilganda yoki yo'l so'raganda Excuse me deyiladi — bu ham «Kechirasiz». Sorry esa xato qilganda, uzr so'rash uchun aytiladi.\nSaqlab qo'ying va ingliz tilini boshlamoqchi bo'lgan do'stingizga yuboring.\nErtaga 1-darsdan boshlab takrorlang: 30 ta darsning hammasi profilimizda.\n\n#ingliztili #inglizchaoson #0daningliztili #english #uzbekistan"
+}
